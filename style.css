@@ -1,0 +1,52 @@
+:root {
+  --bg: #070c1e;
+  --panel: #0f1730;
+  --line: #22305a;
+  --text: #e8eefc;
+  --muted: #9fb0d4;
+  --accent: #39c6ff;
+  --gold: #ffd678;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: radial-gradient(1200px 600px at 10% -10%, #0b3a63 0%, transparent 60%),
+              radial-gradient(900px 600px at 110% 110%, #2a1760 0%, transparent 60%),
+              var(--bg);
+  color: var(--text);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  min-height: 100vh;
+}
+a { color: var(--accent); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 40px 22px 64px; }
+header.site { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+header.site img { width: 56px; height: 56px; border-radius: 13px; }
+header.site .name { font-weight: 700; font-size: 20px; }
+header.site nav { margin-left: auto; display: flex; gap: 18px; font-size: 15px; }
+header.site nav a { color: var(--muted); text-decoration: none; }
+header.site nav a:hover, header.site nav a[aria-current="page"] { color: var(--text); }
+h1 { font-size: 34px; line-height: 1.2; margin: 8px 0 6px; }
+h2 { font-size: 21px; margin: 34px 0 8px; }
+h3 { font-size: 17px; margin: 22px 0 4px; }
+p, li { color: #d6def2; }
+.muted { color: var(--muted); font-size: 15px; }
+.card {
+  background: rgba(15, 23, 48, 0.75);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px 22px;
+  margin: 18px 0;
+}
+.pill {
+  display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 14px; font-weight: 600;
+  border: 1px solid #3d8fc4; color: #8fdcff; margin: 4px 6px 0 0;
+}
+.pill.gold { border-color: #c99a3a; color: var(--gold); }
+ul { padding-left: 22px; }
+footer { margin-top: 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 18px; }
+@media (max-width: 560px) {
+  h1 { font-size: 28px; }
+  header.site { flex-wrap: wrap; }
+  header.site nav { margin-left: 0; width: 100%; }
+}

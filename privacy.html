@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Private Vault For Your Secrets</title>
+  <meta name="description" content="Privacy policy for the Private Vault For Your Secrets iPhone app.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <img src="icon.png" alt="">
+    <div class="name">PrivateVault</div>
+    <nav><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy</a><a href="support.html">Support</a></nav>
+  </header>
+
+  <h1>Privacy Policy</h1>
+  <p class="muted">App: Private Vault For Your Secrets (“PrivateVault”) · Developer: Chidambaram P G · Effective 16 December 2026</p>
+
+  <div class="card">
+    <strong>The short version:</strong> PrivateVault does not collect, sell or share your data. Everything you put in it stays on your iPhone, encrypted. There are no accounts on our servers, no analytics, no ads and no tracking. We never see your files, passwords or notes.
+  </div>
+
+  <h2>1. What we collect</h2>
+  <p>Nothing. PrivateVault has no server. The app does not send your files, credentials, notes, usage data, crash reports or device identifiers to us or to any third party, and it contains no analytics, advertising or tracking code.</p>
+
+  <h2>2. What the app stores on your device</h2>
+  <ul>
+    <li><strong>Inside the encrypted vault:</strong> the photos, videos and documents you add, your payment cards, logins, passkeys, authenticator codes and secure notes. They are encrypted on your device with XChaCha20-Poly1305, using a key derived from your vault passphrase with Argon2id. Your passphrase is not stored by the app in readable form.</li>
+    <li><strong>In the iOS Keychain:</strong> your account login password and, if you turn on Face ID unlock, a copy of your vault passphrase protected by iOS so Face ID can open the vault. Passkey private keys are also kept in the Keychain.</li>
+    <li><strong>In ordinary app storage (not inside the encrypted vault):</strong> your chosen username, app settings, folder names and which folder each file belongs to, and the times of recent unlock attempts.</li>
+  </ul>
+  <p>If you back up your iPhone to iCloud or a computer, that backup may include PrivateVault's data. Vault contents in a backup remain encrypted.</p>
+
+  <h2>3. Permissions the app asks for</h2>
+  <ul>
+    <li><strong>Photos:</strong> to import the photos and videos you pick into the vault. After an import, the app can remove the originals from your Photos library; iOS asks you to confirm before anything is deleted. If you turn on “Also Save to Photos App” for intruder photos, the app adds those photos to your library.</li>
+    <li><strong>Camera:</strong> to scan payment cards and QR codes for authenticator codes, and, for Pro users who leave Intruder Photos on, to take a photo with the front camera after repeated wrong passphrases. These images stay on your device.</li>
+    <li><strong>Face ID:</strong> handled entirely by iOS. The app only learns whether authentication succeeded; it never receives biometric data.</li>
+  </ul>
+
+  <h2>4. The private browser</h2>
+  <p>Websites you open in PrivateVault's browser receive the information any website receives from a browser (for example your IP address). Searches are sent to the search engine you choose (DuckDuckGo, Brave Search, Startpage or SearXNG), under that engine's privacy policy. The browser doesn't save history, and its cookies and cache are deleted when you close it.</p>
+
+  <h2>5. AutoFill</h2>
+  <p>If you enable PrivateVault as a password AutoFill provider in iOS Settings, the website names and usernames of your saved logins (not passwords) are shared with iOS on your device so it can suggest them. Nothing leaves your device.</p>
+
+  <h2>6. Purchases</h2>
+  <p>Lifetime Pro and tips are bought through Apple's App Store. Apple processes the payment; we don't receive your payment details or Apple ID. Purchase status is checked on your device using Apple's StoreKit.</p>
+
+  <h2>7. Deleting your data</h2>
+  <p>Use <em>Settings → Erase &amp; Reset Vault</em> in the app, or delete the app, to remove its data from your device. Because we hold no copy of your data or your passphrase, we cannot recover a vault for you. Keep your 12-word recovery phrase somewhere safe.</p>
+
+  <h2>8. Children</h2>
+  <p>PrivateVault is not directed at children under 13, and we do not knowingly collect information from anyone, including children.</p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
+
+  <h2>10. Contact</h2>
+  <p>Questions about privacy: <a href="mailto:appsofindiedev@gmail.com">appsofindiedev@gmail.com</a></p>
+
+  <footer>© 2026 Chidambaram P G · <a href="support.html">Support</a></footer>
+</div>
+</body>
+</html>
