@@ -4,14 +4,14 @@ Support and privacy policy pages for the **Private Vault For Your Secrets** iPho
 
 | Page | URL once published |
 |---|---|
-| Home | https://chidambarampg.github.io/privatevault-site/ |
-| Privacy Policy | https://chidambarampg.github.io/privatevault-site/privacy.html |
-| Support | https://chidambarampg.github.io/privatevault-site/support.html |
+| Home | https://chidambarampg.github.io/private-vault/ |
+| Privacy Policy | https://chidambarampg.github.io/private-vault/privacy.html |
+| Support | https://chidambarampg.github.io/private-vault/support.html |
 
 ## Publish
-1. On GitHub, create a new **public**, empty repository named `privatevault-site` (no README).
+1. On GitHub, create a new **public**, empty repository named `private-vault` (no README).
 2. Push this folder:
-   `git remote add origin https://github.com/ChidambaramPG/privatevault-site.git && git push -u origin main`
+   `git remote add origin https://github.com/ChidambaramPG/private-vault.git && git push -u origin main`
 3. Repository → **Settings → Pages** → Source: **Deploy from a branch**, Branch: **main**, folder **/ (root)** → Save.
 4. Wait a minute, then open the URLs above.
 
